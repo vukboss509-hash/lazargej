@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Lazar Prank</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+            animation: bgFlash 1s infinite;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @keyframes bgFlash {
+            0% { background-color: #3498db; }
+            25% { background-color: #9b59b6; }
+            50% { background-color: #e74c3c; }
+            75% { background-color: #1abc9c; }
+            100% { background-color: #3498db; }
+        }
+
+        h1 {
+            font-size: 60px;
+            animation: textShake 0.3s infinite;
+        }
+
+        @keyframes textShake {
+            0% { transform: rotate(1deg); }
+            50% { transform: rotate(-1deg); }
+            100% { transform: rotate(1deg); }
+        }
+
+        p {
+            font-size: 24px;
+            max-width: 600px;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 15px 40px;
+            font-size: 20px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            background: black;
+            color: white;
+        }
+
+        button:hover {
+            background: white;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>LAZAR PRANK 🎉</h1>
+
+    <p>
+        Ovo je 100% šala.<br>
+        Ako si Lazar i gledaš ovo — čestitamo, upao si u prank 😎
+    </p>
+
+    <button onclick="prank()">KLIKNI (nećeš se pokajati)</button>
+
+    <script>
+        alert("DOBRODOŠAO NA LAZAR PRANK SAJT 😂");
+
+        function prank() {
+            alert("PRANK LEVEL 1 😜");
+            alert("PRANK LEVEL 2 🤯");
+            alert("OK DOSTA, GOTOVO 😂");
+        }
+    </script>
+
+</body>
